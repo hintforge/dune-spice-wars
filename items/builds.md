@@ -96,7 +96,7 @@ Player-reported AI tendencies in 1.0-era games: the Atreides AI heads for Govern
 
 _source: https://steamcommunity.com/app/1605220/discussions/0/6393481422733947450 , https://steamcommunity.com/app/1605220/discussions/0/3266808619802983447 , https://www.bilibili.com/opus/654965276958261272 , https://www.gameswelt.de/dune-spice-wars/test/test-ab-in-die-wueste-322455 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:forum]
 
-## Builds from 2025 (P2)
+## Builds from 2025
 
 P2 looked for 2025-2026 timed build orders and found only Fremen multiplayer evidence. A 2025-07 thread (patch era v2.2.6 to v2.2.7; current-patch status unverified) gives an example army of 2 Warriors, 5 Skirmishers, 3 Infiltrators, 1 Mobile Turret and 5 Fedaykin; a Bazaar in the 1-slot district and three red (military) buildings in the 3-slot district; Otheym preferred over Chani by several players; and a supply drop, a decoy thumper and hiding tracks kept ready.
 

@@ -2,7 +2,7 @@
 
 **status:** research-integrated
 **last_reconciled:** 2026-11-24
-**patch note:** current patch v2.2.8.33026 wins. Most rules here come from one Korean-language page (NamuWiki, machine-translated to English, page modified 2026-08-07; the P2 capture was cut off at 45,000 of 51,646 characters, so its region list is missing) plus official notes; the Steam beginner guide (2024-03) confirms the Pressure bar and the Fremen relationship bar. The Namu page was modified 2026-08-07 but still prints the pre-2024-11-18 territory goal of 8, so it does not reflect every patch change; where the two disagree the dated official note wins (the Great-House territory goal is 10). No Steam note since 2024-12-12 changes a Conquest rule except the Fremen main-base district of v2.2.8.33019. The Vernius Conquest (P3) has its full treatment in `factions/vernius.md`.
+**patch note:** current patch v2.2.8.33026 wins. Most rules here come from one Korean-language page (NamuWiki, machine-translated to English, page modified 2026-08-07; the P2 capture was cut off at 45,000 of 51,646 characters, so its region list is missing) plus official notes; the Steam beginner guide (2024-03) confirms the Pressure bar and the Fremen relationship bar. The Namu page was modified 2026-08-07 but still prints the pre-2024-11-18 territory goal of 8, so it does not reflect every patch change; where the two disagree the dated official note wins (the Great-House territory goal is 10). No Steam note since 2024-12-12 changes a Conquest rule except the Fremen main-base district of v2.2.8.33019. The Vernius Conquest has its full treatment in `factions/vernius.md`.
 
 ## Flow
 
@@ -184,7 +184,7 @@ House-win achievements: The Duke of Caladan (Atreides), The Baron of Giedi Prime
 
 _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
-The house-win achievement for the paid DLC is The Earl of Ix (win a Conquest as Vernius); its entry is resolved in `achievements.md` (P3).
+The house-win achievement for the paid DLC is The Earl of Ix (win a Conquest as Vernius); its entry is resolved in `achievements.md`.
 
 _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:vernius_ [Single source -- verify · class:editorial-en]
 

@@ -254,7 +254,7 @@ _source: https://www.wemod.com/cheats/dune-spice-wars-trainers/achievements 2026
 ### Friendly Native
 > **Cross-system dependency** -- see `dependencies.md` DEP-010.
 - **id:** `ConquestFriendlyNative` · **hidden:** unknown · **trigger_type:** branch · **genre:** mission, social · **missable:** scenario-locked · **ponr-window:** Pressure under 100% · **vector-binding:** `sections/conquest.md` (Fremen friendship)
-- **trigger:** ally the Fremen in Conquest (TrueSteamAchievements, read in P2). **prereqs:** Fremen friendship 100% (`sections/conquest.md`).
+- **trigger:** ally the Fremen in Conquest (TrueSteamAchievements). **prereqs:** Fremen friendship 100% (`sections/conquest.md`).
 - **platform-list check:** this name was not among the 26 seen on the live Steam page (2026-11-07 recount); unverified against live platform list.
 _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements , https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · achievement: ConquestFriendlyNative · achievement-hidden: unknown · trigger_type: branch · genre: mission, social · entity: fremen_ [Single source -- verify · class:editorial-en]
 
@@ -284,7 +284,7 @@ _source: https://vandal.elespanol.com/logros/pc/dune-spice-wars/111674 , https:/
 
 ### United People
 - **id:** `ConquestUnitedPeople` · **hidden:** unknown · **trigger_type:** branch · **genre:** mission · **missable:** scenario-locked · **ponr-window:** Pressure under 100% · **vector-binding:** `sections/conquest.md` (Fremen unity)
-- **trigger:** unite the Fremen in Conquest (TrueSteamAchievements, read in P2). **prereqs:** Fremen unity 100% in a Fremen run (`sections/conquest.md`).
+- **trigger:** unite the Fremen in Conquest (TrueSteamAchievements). **prereqs:** Fremen unity 100% in a Fremen run (`sections/conquest.md`).
 - **platform-list check:** this name was not among the 26 seen on the live Steam page (2026-11-07 recount); unverified against live platform list.
 _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements , https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · achievement: ConquestUnitedPeople · achievement-hidden: unknown · trigger_type: branch · genre: mission · entity: fremen_ [Single source -- verify · class:editorial-en]
 
@@ -308,7 +308,7 @@ _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements 202
 
 ### Corrupted Nobility
 - **id:** `ConquestCorruptedNobility` · **hidden:** unknown · **trigger_type:** branch · **genre:** class, mission · **missable:** scenario-locked · **ponr-window:** Pressure under 100% · **vector-binding:** `sections/conquest.md` (Faufreluche corruption)
-- **trigger:** corrupt the Faufreluches in a Smuggler Conquest (TrueSteamAchievements, read in P2). **prereqs:** corruption 100% (`sections/conquest.md`).
+- **trigger:** corrupt the Faufreluches in a Smuggler Conquest (TrueSteamAchievements). **prereqs:** corruption 100% (`sections/conquest.md`).
 - **platform-list check:** this name was not among the 26 seen on the live Steam page (2026-11-07 recount); unverified against live platform list.
 _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements , https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · achievement: ConquestCorruptedNobility · achievement-hidden: unknown · trigger_type: branch · genre: class, mission · entity: smugglers_ [Single source -- verify · class:editorial-en]
 
@@ -396,13 +396,13 @@ _source: https://vandal.elespanol.com/logros/pc/dune-spice-wars/111674 , https:/
 ### Kwisatz Haderach
 > **Cross-system dependency** -- see `dependencies.md` SEQ-001.
 - **id:** `ConquestKwisatzHaderach` · **hidden:** unknown · **trigger_type:** mastery · **genre:** mission · **missable:** yes (time limit per run) · **ponr-window:** four years (in-game unconfirmed) · **vector-binding:** `sections/conquest.md`
-- **trigger:** win a Conquest in under 4 years (TrueSteamAchievements, read in P2; "in-game" is not confirmed).
+- **trigger:** win a Conquest in under 4 years (TrueSteamAchievements; "in-game" is not confirmed).
 - **platform-list check:** this name was not among the 26 seen on the live Steam page (2026-11-07 recount); unverified against live platform list.
 _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · achievement: ConquestKwisatzHaderach · achievement-hidden: unknown · trigger_type: mastery · genre: mission_ [Single source -- verify · class:editorial-en]
 
 ### Golden Path
 - **id:** `ConquestGoldenPath` · **hidden:** unknown · **trigger_type:** mastery · **genre:** mission · **missable:** only-on-difficulty · **ponr-window:** difficulty chosen at run start · **vector-binding:** `sections/conquest.md`
-- **trigger:** win a Conquest on Insane (TrueSteamAchievements, read in P2).
+- **trigger:** win a Conquest on Insane (TrueSteamAchievements).
 - **platform-list check:** this name was not among the 26 seen on the live Steam page (2026-11-07 recount); unverified against live platform list.
 _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: ConquestGoldenPath · achievement-hidden: unknown · trigger_type: mastery · genre: mission_ [Single source -- verify · class:editorial-en]
 

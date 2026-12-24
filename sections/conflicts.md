@@ -21,7 +21,7 @@
 
 _source: https://gamerant.com/dune-spice-wars-win-conditions-victory-how/ , https://www.gamepressure.com/dune-spice-wars/victory-conditions/z1fbde , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4587497456683917161 , https://dunespicewars.fandom.com/wiki/Charter , https://dune-spice-wars.github.io/duneopedia/gameplay.html , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 , https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C , https://www.reddit.com/r/Dunespicewars/comments/1lsxdbc/am_i_ready_for_multiplayer_any_tips/ , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5679673637652411956 , https://dune-spice-wars.github.io/duneopedia/units.html , https://dune-spice-wars.github.io/duneopedia/developments.html , https://dunespicewars.fandom.com/wiki/Landsraad_Standing , https://docs.google.com/document/d/1LOwlJxOl1-0WhCfDtR5rmxcoiG30G8nzNREUZxs6Ch4 , https://www.youtube.com/watch?v=ZFNAL3cVmoM , https://dune-spice-wars.github.io/duneopedia/arrakis 2026-11-07 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Contradicted across sources -- see notes]
 
-## Resolved by P2
+## Resolved
 
 | Topic | What the sources showed | tier |
 |---|---|---|
@@ -43,7 +43,7 @@ _source: https://docs.google.com/document/d/1LOwlJxOl1-0WhCfDtR5rmxcoiG30G8nzNRE
 
 _source: https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-## Open conflicts added by P3 (House Vernius of Ix)
+## Open conflicts (House Vernius of Ix)
 
 | Topic | Values and sources | Current-patch reading | tier |
 |---|---|---|---|
@@ -60,7 +60,7 @@ _source: https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA
 
 _source: https://dune-spice-wars.github.io/duneopedia/vernius.html , https://www.youtube.com/watch?v=fcAqG6QYj4U , https://www.youtube.com/watch?v=1L-QhvIR0zk , https://www.youtube.com/watch?v=3S7XR-VRX58 , https://www.youtube.com/watch?v=ZFNAL3cVmoM , https://steamcommunity.com/app/1605220/discussions/0/4363500868530352166 , https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3t1nQmE0I , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5679673637652411370 , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5963413728335113504 , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5686430301714804124 , https://www.reddit.com/r/Dunespicewars/comments/1iygf2x/house_vernius_is_the_best_faction_so_far/ , https://www.reddit.com/r/Dunespicewars/comments/1mbvqhz/my_thoughts_on_vernius/ 2026-11-07 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:vernius_ [Contradicted across sources -- see notes]
 
-## Resolved or corrected by P3
+## Resolved or corrected later
 
 | Topic | What the sources showed | tier |
 |---|---|---|

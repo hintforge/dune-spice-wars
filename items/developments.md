@@ -71,7 +71,7 @@ _source: https://dune-spice-wars.github.io/duneopedia/developments.html , https:
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-012.
 
-## Faction-unique replacement nodes seen in P2
+## Faction-unique replacement nodes
 
 Atreides: Local Community, Urban Planning, Post-Trauma Reintegration, Atreides Sympathizers, Sustainable Spying, Veteran Militia. Ecaz: Inspiring Standard, Logistical Flourish. Harkonnen: Work Ethics, Cruel Reputation, Landsraad Whispers, Enhanced Questioning. (Full unique lists per faction: `items/upgrades.md`.)
 

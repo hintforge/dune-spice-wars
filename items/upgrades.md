@@ -2,9 +2,9 @@
 
 **status:** research-integrated
 **last_reconciled:** 2026-11-07
-**patch note:** Duneopedia (undated; consistent with v2.2.3) supplies the node and building lists; official notes supply the balance changes. Current patch v2.2.8.33026 wins; P2 re-checked: no Steam post after v2.2.5 changes a Development; P3 found the 2025-07-09 post (v2.2.7.32974) changes the Vernius Harmless Gadget treaty, which is not a Development. The shared Development tree and its cost formula are now in `items/developments.md` and the Armory gear lists are in `items/gear.md` (P2); this file holds the unique nodes per faction and the 2024-12-04 gear reworks. House Vernius (P3) is the last section below.
+**patch note:** Duneopedia (undated; consistent with v2.2.3) supplies the node and building lists; official notes supply the balance changes. Current patch v2.2.8.33026 wins; P2 re-checked: no Steam post after v2.2.5 changes a Development; P3 found the 2025-07-09 post (v2.2.7.32974) changes the Vernius Harmless Gadget treaty, which is not a Development. The shared Development tree and its cost formula are now in `items/developments.md` and the Armory gear lists are in `items/gear.md`; this file holds the unique nodes per faction and the 2024-12-04 gear reworks. House Vernius is the last section below.
 
-Unique Developments per faction counted from the faction pages: Atreides 12, Harkonnen 11, Smugglers 12, Fremen 14, Corrino 12, Ecaz 12, Vernius 12 (P3). The lists below are grouped by Development category in the source's order (Statecraft, Expansion, Economy, Military where the source gave the groups; Harkonnen, Corrino and Fremen lists follow the source's groups).
+Unique Developments per faction counted from the faction pages: Atreides 12, Harkonnen 11, Smugglers 12, Fremen 14, Corrino 12, Ecaz 12, Vernius 12. The lists below are grouped by Development category in the source's order (Statecraft, Expansion, Economy, Military where the source gave the groups; Harkonnen, Corrino and Fremen lists follow the source's groups).
 
 ## House Atreides
 
@@ -74,7 +74,7 @@ _source: https://dune-spice-wars.github.io/duneopedia/vernius.html , https://ste
 
 ## Cross-faction upgrades
 
-Barracks gear is free to install and costs Solari only to remove or swap (2024-03-07 rework; gear switching cost 1000 to 500 Solari in Community Update #3). The Armory's second gear slot is unlocked by one specific Military development per faction (Harkonnen: Adrenaline Addiction; Smugglers: Industrial Scavenging; Corrino: Imperial Command; Fremen: Stalwart Alliance; Atreides and Ecaz: Army Logistics, found in P2). The per-unit gear options for five factions are in `items/gear.md` (from the developer's changelist); House Vernius has its own section above and in `items/gear.md`.
+Barracks gear is free to install and costs Solari only to remove or swap (2024-03-07 rework; gear switching cost 1000 to 500 Solari in Community Update #3). The Armory's second gear slot is unlocked by one specific Military development per faction (Harkonnen: Adrenaline Addiction; Smugglers: Industrial Scavenging; Corrino: Imperial Command; Fremen: Stalwart Alliance; Atreides and Ecaz: Army Logistics). The per-unit gear options for five factions are in `items/gear.md` (from the developer's changelist); House Vernius has its own section above and in `items/gear.md`.
 
 _source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5963413728335113504 , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5679673637652411956 , https://dune-spice-wars.github.io/duneopedia/buildings 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
 

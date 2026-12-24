@@ -5,7 +5,7 @@
 
 This game has no carried items. Files here hold the nearest equivalents:
 
-- `abilities.md` -- councilors, heroes and unique operations for the six free factions and House Vernius (P3)
+- `abilities.md` -- councilors, heroes and unique operations for the six free factions and House Vernius
 - `upgrades.md` -- unique developments, unique buildings, gear changes and the second Armory slot
 - `developments.md` -- the 36 shared Developments (four categories, four tiers), prerequisites and the Knowledge cost formula
 - `gear.md` -- Armory gear options per unit for Atreides, Harkonnen, Smugglers, Fremen, Ecaz and Vernius, with the later replacements
