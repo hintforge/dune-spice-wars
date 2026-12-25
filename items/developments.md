@@ -2,7 +2,7 @@
 
 **status:** research-integrated
 **last_reconciled:** 2026-12-24
-**patch note:** the node list and prerequisites come from Duneopedia (undated; its unit data equals the August 2024 notes, so it is at least as new as 2024-08-22) and agree with the Fandom node list. The cost formula is Fandom's. No Steam patch note after v2.2.5 changes a Development, but v2.2.6.32935 (2025) has no post, so its contents are unknown. Current patch v2.2.8.33026 wins; where a number comes from an older note it says so.
+**patch note:** the node list and prerequisites come from Duneopedia (undated; its unit data equals the August 2024 notes, so it is at least as new as 2024-08-22) and agree with the Fandom node list. The cost formula is Fandom's. No Steam patch note after v2.2.5 changes a Development, but v2.2.6.32935 (2025) has no post, so its contents are unknown. Current patch v2.2.8.33028 wins; where a number comes from an older note it says so.
 
 The Developments window opens once the first village is captured. There are four categories (Economy, Military, Statecraft, Expansion) with 9 shared nodes each, 36 in total, in four tiers. Each faction replaces some of these nodes with unique ones (unique nodes: `items/upgrades.md`).
 

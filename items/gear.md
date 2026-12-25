@@ -2,7 +2,7 @@
 
 **status:** research-integrated
 **last_reconciled:** 2026-12-24
-**patch note:** the four gear options per unit come from the developer's Heroes of Dune changelist (2024-03-07); later replacements come from the Steam patch notes through 2024-12-04. Nothing after 2024-12-04 was found to change gear, but only the Steam posts were checked, so an unlisted gear is not verified unchanged. Current patch v2.2.8.33026 wins. The changelist gives no gear for ships and heroes.
+**patch note:** the four gear options per unit come from the developer's Heroes of Dune changelist (2024-03-07); later replacements come from the Steam patch notes through 2024-12-04. Nothing after 2024-12-04 was found to change gear, but only the Steam posts were checked, so an unlisted gear is not verified unchanged. Current patch v2.2.8.33028 wins. The changelist gives no gear for ships and heroes.
 
 ## Rules
 
