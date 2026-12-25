@@ -8,7 +8,7 @@ The match-by-match gates are in `sections/solo_skirmish.md` (skirmish and standa
 
 ## Which first-pass numbers still hold
 
-Economy outputs, unit stats, Landsraad rules, CHOAM rules and Hegemony thresholds are unchanged as far as the posts after v2.2.5 reveal (the 2025-07-09 post changes only a Vernius treaty). Duneopedia's Hawk and Spire values equal the August 2024 official notes, so it is at least as new as 2024-08-22. Two Duneopedia numbers disagree with the March 2024 changelist (Border Defense, Energy Efficiency; `items/developments.md`). The v2.2.6 contents are unknown, so "holds" means "no later note found".
+Economy outputs, unit stats, Landsraad rules, CHOAM rules and Hegemony thresholds are unchanged as far as the posts after v2.2.5 reveal (the 2025-07-09 post changes only a Vernius treaty). Duneopedia's Hawk and Spire values equal the August 2024 official notes, so it is at least as new as 2024-08-22. For two Developments, Border Defense and Energy Efficiency, Duneopedia prints older values; the developer's current ones are in `items/developments.md`. The v2.2.6 contents are unknown, so "holds" means "no later note found".
 
 _source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643345529 , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114027994 , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891922277 , https://dune-spice-wars.github.io/duneopedia/units.html 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 

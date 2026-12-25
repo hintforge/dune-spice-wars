@@ -24,7 +24,7 @@ _source: https://dune-spice-wars.github.io/duneopedia/atreides , https://steamst
 |---|---|---|---|
 | Trooper | 500 / 14 / 6, melee | 50 Manpower, 5 CP, 3 days; upkeep 10; +3 Power under at least one allied unit bonus | none |
 | Ranger | 400 / 17 / 0, range 35 | 40 Manpower, 4 CP; upkeep 8; Suppression -10% target damage | none |
-| Heavy Weapon Squad | 400 / 23 / 0, range 35 | 40 Manpower, 4 CP; upkeep 8; Disruption -2 Armor; Demolition area with 30% chance to destroy Armor | none |
+| Heavy Weapon Squad | 400 / 23 / 0, range 35 | 40 Manpower, 4 CP; upkeep 8; Disruption -2 Armor; Demolition (damage in an area around the target) | none |
 | Support Drone (needs Mechanization) | 400 / 14 / 4, range 25 | 300 Solari, 3 CP, 3 Fuel Cells, 5 days; upkeep 12; Field Recovery saves up to 2 nearby non-mechanical units | progression |
 | Warden (5,000 Hegemony) | 500 / 16 / 8, melee | 100 Solari, 50 Manpower, 5 CP; upkeep 20; Bulwark +2 Armor to other allies at short range | progression |
 | Hawk (Spacing Guild Branch) | 250 / 8 / 4, range 35 | 3 CP, 9 Guild Favour, 3 Fuel Cells; upkeep 12; Armored Hull -30% ground damage | progression |

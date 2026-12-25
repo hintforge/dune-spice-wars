@@ -74,17 +74,14 @@ Checked by P1 on 2026-11-07 (one deep-research run; discovery is not exhaustive)
 
 ### P1 (2026-11-07): sources found but not read
 
-- Gamesplanet achievements page, https://us.gamesplanet.com/community/dune-spice-wars-steam-key--5533-1/achievements -- cloudflare; trigger text for 7 Conquest achievements (named in `achievements.md`) came only from a search-tool summary in P1; P2 read the same triggers on TrueSteamAchievements, so those 7 entries are now resolved but keep `hidden: unknown`. The Gamesplanet page states 103 lines, one more than Steam, and is still unread.
+- Gamesplanet achievements page, https://us.gamesplanet.com/community/dune-spice-wars-steam-key--5533-1/achievements -- cloudflare; trigger text for 7 Conquest achievements (named in `achievements.md`) came only from a search-tool summary in P1; P2 read the same triggers on TrueSteamAchievements, so those 7 entries are resolved, hidden flags included. The Gamesplanet page states 103 lines, one more than Steam, and is still unread.
 - SteamHunters and completionist.me achievement lists -- cloudflare, blocked 2026-11-07.
 - GameStar review (German) -- cloudflare, blocked 2026-11-07.
 - dunespicewars.com Conquest and other posts -- HTTP 403 on both fetch tools; official announcement text.
-- Google Docs full changelists linked from the Conquest Update and Heroes of Dune posts -- fetch returned an unrelated summary; unverified.
-- Steam guide "Spice addiction guide... Insane" (id 2809136076) -- not fetched; Fremen Insane strategy.
 - 2022 faction guides (The Gamer Fremen, Cultured Vultures, GameSkinny, GamePressure faction pages, wotpack.ru, Gamersky/Bilibili zones) -- not fetched; they predate the 2024-03 rework.
 - Fandom pages for Landsraad Standing and Developments -- read in P2; the Fandom unit pages are still unread (Duneopedia covers units).
 - Reddit threads (Vernius, "Community Multiplayer Rebalance Mod", "1.0 House Harkonnen Guide", "Harkonnen conquest bonuses are insane", "New Content?") -- titles seen only.
 - YouTube: two gameplay videos loaded but no transcript could be extracted; no video segment was transcribed.
-- Steam news archive 2022 to 2023 (Line in the Sand, Air & Sand, Community Updates #1 and #2, Ecaz introduction) -- titles and dates only.
 
 ### P1 (2026-11-07): gaps and open conflicts
 
@@ -106,11 +103,11 @@ Checked by P1 on 2026-11-07 (one deep-research run; discovery is not exhaustive)
 
 ### P3 (2026-11-07): House Vernius of Ix -- sources not read, tools, gaps
 
-- One deep-research run (no second tool, so nothing is corroborated across research tools). It read the full NamuWiki Conquest page (51,570 characters), which answers the P2 gap about the nine Vernius traits; its region adjacency graph and per-house passive-bonus ownership are still not in any extract used.
+- One deep-research run (no second tool, so nothing is corroborated across research tools). It read the full NamuWiki Conquest page (51,570 characters), which answers the P2 gap about the nine Vernius traits; its region list and the owner of each passive bonus are in `sections/conquest.md`.
 - Steam Community thread "Vernius Suck", https://steamcommunity.com/app/1605220/discussions/0/4363500868530352166 -- read only through a fetch-tool summary, not verbatim (April 2024: standing and design opinions). A person can open it in a browser.
 - Reddit threads, titles only: https://www.reddit.com/r/Dunespicewars/comments/1bdrgqg/is_house_vernius_underpowered/ (2024-03-13), https://www.reddit.com/r/Dunespicewars/comments/1jnpxjr/i_must_not_be_smart_enough_for_vernius/ (rate-limited, cited for two small claims and never read), /1m2jah5/ (Dune Circuit community mod), /1i9yim6/, /1lsxdbc/ (multiplayer tips) and the QuinnQuest threads. The Reddit reader returned coverage "unknown" on every thread read and the browser fetch was refused (challenge) on two. A signed-in browser can read the full comment trees.
 - YouTube: four Vernius videos were transcribed (DuneBro 2024-03-12, Daevohk 2024-06-18, Jinshe in French 2024-03-30, Noteau in French 2024-05-11), the last three by keyword windows only. Found but not transcribed: DuneBro beginners guide (2024-03-08, captions saved), Grayzo (2025-08-22), a French overview and a councilors guide for all factions.
-- Not read: Steam news before 2024-02 and the DLC's own store HTML page (the store API text was used), the contents and price of "The Ixian Edition" bundle. No Chinese or Russian Vernius strategy page was found; the localized store texts (French, German, Russian, Simplified Chinese) were used for the non-English check. German press (Gameswelt) was read through a fetch-tool summary.
+- The DLC's store page and the contents and price of "The Ixian Edition" bundle are in `factions/vernius.md`. No Chinese or Russian Vernius strategy page was found; the localized store texts (French, German, Russian, Simplified Chinese) were used for the non-English check. German press (Gameswelt) was read through a fetch-tool summary.
 - Companion tools after P3: Duneopedia (Vernius councilors, 9 units, a 36-node tree with unique markers, Neural Node, undated; its "Faction Bonuses" block for Vernius is wrong and is not used); the older fan database dunespicewars.github.io is a 404; the Dune Circuit Community Mod and QuinnQuest threads change numbers and are not planners; three auto-generated guide sites (gleetron, fusa-ap5, ifrriqog on pages.dev) are unreliable and were not fetched. No planner, build-order tool, Vernius map or collectible tracker exists for this game.
 - Gaps (no readable source states them): development costs and tier positions; S-Vault building costs and upkeep; councilor unlock conditions; node count, per-region and distance limits, and whether an enemy captures a node; numeric tether ranges; what happens at 0 Fuel Cells without Water Batteries and whether units consume Fuel Cells per day; whether the first hero pick is free; Vernius's own Conquest win goals and any stage plan; whether a non-owner can join a lobby with a Vernius player; whether Vernius can earn the Scrappers achievement; the role of the Experimental Alloy Furnace; whether obfuscation can be broken or differs by mode; unlock conditions and Intel costs of Ambient Connection, Empirical Data and Hidden Backdoor; what v2.2.6.32935 changed for Vernius. Disputed values: `sections/conflicts.md`.
 

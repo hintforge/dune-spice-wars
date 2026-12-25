@@ -98,7 +98,7 @@ _source: https://vandal.elespanol.com/logros/pc/dune-spice-wars/111674 , https:/
 
 ### Favoritism
 - **id:** `Favoritism` · **hidden:** no · **trigger_type:** progression · **missable:** no · **ponr-window:** n/a · **vector-binding:** `items/abilities.md`
-- **trigger:** choose a hero. **prereqs:** 10,000 Hegemony and 1,000 Solari.
+- **trigger:** choose a hero. **prereqs:** 10,000 Hegemony; the first pick is free (`mechanics.md`, Heroes).
 _source: https://steamcommunity.com/stats/1605220/achievements , https://www.wemod.com/cheats/dune-spice-wars-trainers/achievements 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: Favoritism · achievement-hidden: no · trigger_type: progression_ [Confirmed: 2 sources, 1 language]
 
 ### Interstellar Transit

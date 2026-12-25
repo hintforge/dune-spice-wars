@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-11-07
 **patch note:** numbers are Duneopedia's (undated; consistent with v2.2.3, 2024-12-04) unless a line cites an official note. Current patch v2.2.8.33026 wins; P2 re-checks.
 
-Heroes, councilors and unique operations for the six free factions. Heroes unlock at 10,000 Hegemony; each costs 1,000 Solari (Fremen Chani and Otheym also 150 Authority), 15 days to recruit, 20 Solari upkeep. Councilors are chosen two at a time from four per faction at game start; "Hard" and "Easy" are the operation-difficulty style labels the source gives each councilor. Faction operations cost Intel (and Solari at the higher levels). House Vernius of Ix (paid DLC) has its own section at the end of the faction list below; its full file is `factions/vernius.md`.
+Heroes, councilors and unique operations for the six free factions. Heroes unlock at 10,000 Hegemony; the first pick is free, and buying a dead hero again costs 1,000 Solari and 30 Standing (Fremen: 150 Authority). They take 15 days to recruit and 20 Solari upkeep (`mechanics.md`, Heroes). Councilors are chosen two at a time from four per faction at game start; "Hard" and "Easy" are the operation-difficulty style labels the source gives each councilor. Faction operations cost Intel (and Solari at the higher levels). House Vernius of Ix (paid DLC) has its own section at the end of the faction list below; its full file is `factions/vernius.md`.
 
 ## House Atreides
 
@@ -73,7 +73,7 @@ Councilors.
 
 _source: https://dune-spice-wars.github.io/duneopedia/smugglers , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506359205976 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: smugglers_ [Confirmed: 2 sources, 1 language]
 
-Heroes: Drisq (1000 Solari; 600 HP / 40 Power / 2 Armor, range 80) and Bannerjee (1000 / 23 / 5). A 2022 Steam guide rated Drisq poorly and Bannerjee well, but both have been reworked since.
+Heroes: Drisq (600 HP / 40 Power / 2 Armor, range 80) and Bannerjee (1000 / 23 / 5). A 2022 Steam guide rated Drisq poorly and Bannerjee well, but both have been reworked since.
 
 _source: https://dune-spice-wars.github.io/duneopedia/smugglers 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: smugglers_ [Single source -- verify · class:community-wiki]
 
@@ -96,7 +96,7 @@ Councilors.
 
 _source: https://dune-spice-wars.github.io/duneopedia/fremen , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506359205976 , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: fremen_ [Confirmed: 2 sources, 1 language]
 
-Heroes: Chani (1000 Solari + 150 Authority; 600 HP / 18 Power / 4 Armor) and Otheym (600 / 36 / 3, range 35).
+Heroes: Chani (600 HP / 18 Power / 4 Armor) and Otheym (600 / 36 / 3, range 35).
 
 _source: https://dune-spice-wars.github.io/duneopedia/fremen 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: fremen_ [Single source -- verify · class:community-wiki]
 
