@@ -6,7 +6,7 @@
 **entity-hidden:** no
 **first-encounter-zone:** n/a (generated maps)
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
+**last_reconciled:** 2026-12-24
 
 ## Current status
 
@@ -54,7 +54,7 @@ _source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_ann
 
 ## Achievements
 
-Visionary Rebel (win as Fremen), Ichwan Bedwine (ally every Sietch), Sandlord (control 2 Deep Deserts), Recycling (500 Spaceship Parts), Friendly Native, United People, The Liberator of Dune (Conquest; sources unreachable): see `achievements.md`.
+Visionary Rebel (win as Fremen), Ichwan Bedwine (ally every Sietch), Sandlord (control 2 Deep Deserts), Recycling (500 Spaceship Parts), Friendly Native, United People, The Liberator of Dune (Conquest): see `achievements.md`.
 
 _source: https://vandal.elespanol.com/logros/pc/dune-spice-wars/111674 , https://us.gamesplanet.com/community/dune-spice-wars-steam-key--5533-1/achievements 2026-11-07 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · entity: fremen_ [Single source -- verify · class:editorial-en]
 

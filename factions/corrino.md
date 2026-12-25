@@ -6,7 +6,7 @@
 **entity-hidden:** no
 **first-encounter-zone:** n/a (generated maps)
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
+**last_reconciled:** 2026-12-24
 
 ## Current status
 
@@ -32,7 +32,7 @@ _source: https://dune-spice-wars.github.io/duneopedia/corrino , https://steamsto
 
 _source: https://dune-spice-wars.github.io/duneopedia/corrino 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: corrino_ [Single source -- verify · class:community-wiki]
 
-Heroes, councilors, operations, developments, buildings and builds: see `items/abilities.md`, `items/upgrades.md`, `items/builds.md`.
+Heroes, councilors, operations, developments, buildings, gear and builds: see `items/abilities.md`, `items/gear.md`, `items/upgrades.md`, `items/builds.md`.
 
 ## Conquest
 

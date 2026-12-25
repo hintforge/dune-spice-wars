@@ -59,8 +59,6 @@ RULES = [
     dict(section="people", scope="own", file="factions/{id}.md", h2=r"^Councilors$"),
     dict(section="people", scope="own", file="factions/{id}.md", start=r"^\| Hero "),
     dict(section="people", scope="shared", file="mechanics.md", h2=r"^Heroes$"),
-    dict(section="people", scope="shared", file="sections/conflicts.md", h2=r"^Open conflicts$",
-         start=r"^\| Topic ", rows=r"^First hero pick cost"),
     # Conquest starting traits and house features
     dict(section="traits", scope="shared", file="sections/conquest.md", h2=r"^Starting traits per house$",
          start=r"^\| House ", rows="faction"),

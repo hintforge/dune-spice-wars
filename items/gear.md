@@ -1,8 +1,8 @@
 # Dune: Spice Wars -- Armory gear per unit
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
-**patch note:** the four gear options per unit come from the developer's Heroes of Dune changelist (2024-03-07); later replacements come from the Steam patch notes through 2024-12-04. Nothing after 2024-12-04 was found to change gear, but only the Steam posts were checked, so an unlisted gear is not verified unchanged. Current patch v2.2.8.33026 wins. Corrino units, the Fedaykin, the Harpy and all later heroes and ships are not covered (gap).
+**last_reconciled:** 2026-12-24
+**patch note:** the four gear options per unit come from the developer's Heroes of Dune changelist (2024-03-07); later replacements come from the Steam patch notes through 2024-12-04. Nothing after 2024-12-04 was found to change gear, but only the Steam posts were checked, so an unlisted gear is not verified unchanged. Current patch v2.2.8.33026 wins. The changelist gives no gear for ships and heroes.
 
 ## Rules
 
@@ -49,7 +49,7 @@ _source: https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3
 | Unit | Gear options (2024-03-07) | Later change |
 |---|---|---|
 | Scavenger | Chasing Stance, Gnarly Recyclers, Heavy Armor, Dismantling Tools | none found |
-| Wrecker | Concentrated Toxins, Bazookas, Traumatic Repeater, Stinging Gas | three gear changes on 2024-12-04 (the Concentrated Toxins +75% is recorded in `items/upgrades.md`; the other two are not listed in the source read) |
+| Wrecker | Concentrated Toxins, Bazookas, Traumatic Repeater, Stinging Gas | 2024-12-04: Concentrated Toxins +50% to +75% damage; Traumatic Repeater takes 1 more armor from any damaged target; Stinging Gas no longer costs 1 Power |
 | Sniper | Propelling Ammo, Recursive Lense, Distorsion Umbrella, Whistling Ammo | Distorsion Umbrella replaced by Barrel Cleaner (2024-12-04) |
 | Scavenging Drone | Shielding Straightener, Shock Dampener, Optic Camouflage, Motivational Cashbox | none found |
 | Free Company | Running Sandshoes, Stealth Gear, Dual Guns, Dismantling Tools | none found |
@@ -65,6 +65,7 @@ _source: https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3
 | Warrior | Dry Training, Sand Cover, Confusing Tactics, Shelter Maps | Dry Training: +1 health per Water (2024-12-04) |
 | Skirmisher | Camouflage Fabric, Scatter Grenades, Anti-personnel Shrapnels, Loud Bang | none found |
 | Infiltrator | Camouflage Fabric, Electronic Scrambler, Chasing Stance, Focused Mind | Focused Mind +1 armor (2024-12-04) |
+| Fedaykin | Maker's Effigy, Devastating Strikes, Confusing Tactics, Self Sufficiency | none found |
 | Kulon Caravan (see the naming note) | Folding Frame, Ambush Camouflage, Shadow Scan, Preloaded Weapons | none found |
 
 _source: https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3t1nQmE0I , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506359205976 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: fremen_ [Single source -- verify · class:official-pr]
@@ -78,7 +79,7 @@ _source: https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3
 | Squire | Front Line Tactics, Knightly Protector, Sobering Medication, Prickly Spear | none found |
 | Musketeer | Shadow Scan, Heavy Loads, Barrel Cleaner, Bird Slayer | none found |
 | Fencer | Jumping Boots, Personal Mantlet, Parrying Armguards, Chasing Stance | none found |
-| War Banner | Distracting Lights, Marching Colors, Propaganda Machine, Big Banner | three gear changes on 2024-12-04 (not listed in the source read) |
+| War Banner | Distracting Lights, Marching Colors, Propaganda Machine, Big Banner | Big Banner widens the banner's range (2024-08-01). 2024-12-04: Distracting Lights -20% to -30% damage from units that target the banner; Propaganda Machine now cuts enemy damage at range by 10%; Big Banner +300 to +100 health, no longer raises the Command Point requirement |
 | Knight | Vow of Bravery, Vow of Fervor, Vow of Heroism, Vow of Honor | Vow of Bravery armor penalty -3 to -2 (2024-03-13) |
 
 _source: https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3t1nQmE0I , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506359205976 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ecaz_ [Single source -- verify · class:official-pr]
@@ -107,6 +108,22 @@ _source: https://www.reddit.com/r/Dunespicewars/comments/1q32bqf/vernius_guide/ 
 
 > see factions/vernius.md for full summary
 
-## Not covered
+## House Corrino
 
-House Corrino units, the Fedaykin, the Harpy, heroes and ships. [location inventory incomplete]
+| Unit | Gear options (2024-03-07) | Later change |
+|---|---|---|
+| Conscript Swordsman | Small Formation, Supporting Tactics, Live Reformation, Parrying Armguards | none found |
+| Conscript Rifleman | Small Formation, Supporting Tactics, Live Reformation, Whistling Ammo | none found |
+| Incinerator | Wide Nozzle, Exotic Compounds, Phosphorus Mix, Terrifying Mask | none found |
+| Artillery Drone | Long Cannons, Heavy Loads, Incendiary Ammo, Whistling Ammo | none found |
+| Sardaukar | Frightening Reputation, Parrying Armguard, Sardaukar Cleaver, Battlefield Frenzy | none found |
+
+_source: https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3t1nQmE0I , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506359205976 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: corrino_ [Single source -- verify · class:official-pr]
+
+> see factions/corrino.md for full summary
+
+## Ships and heroes
+
+The changelist lists gear for ground units and drones only. No ship (Hawk, Harpy, Spire, Hammer and the frigates) and no hero has a gear list in it. The Fremen Altar is the exception in kind: it equips "on-board enhancements", which are not Armory gear.
+
+_source: https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3t1nQmE0I 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:official-pr]

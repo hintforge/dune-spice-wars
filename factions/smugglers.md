@@ -6,7 +6,7 @@
 **entity-hidden:** no
 **first-encounter-zone:** n/a (generated maps)
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
+**last_reconciled:** 2026-12-24
 
 ## Current status
 
@@ -46,7 +46,7 @@ Smuggler Conquest rules (win condition, mission types): see `sections/conquest.m
 
 ## Achievements
 
-Cunning Criminal (win as Smugglers), Underworld Empire (an HQ in every enemy village and Main Base), Total Infiltration (21 infiltration levels), The Godfather of Arrakis, Corrupted Nobility (Conquest; sources unreachable): see `achievements.md`.
+Cunning Criminal (win as Smugglers), Underworld Empire (an HQ in every enemy village and Main Base), Total Infiltration (21 infiltration levels), The Godfather of Arrakis, Corrupted Nobility (Conquest): see `achievements.md`.
 
 _source: https://vandal.elespanol.com/logros/pc/dune-spice-wars/111674 , https://us.gamesplanet.com/community/dune-spice-wars-steam-key--5533-1/achievements 2026-11-07 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · entity: smugglers_ [Single source -- verify · class:editorial-en]
 

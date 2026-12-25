@@ -1,8 +1,8 @@
 # Dune: Spice Wars -- Multiplayer and co-op
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
-**patch note:** current patch v2.2.8.33026 wins. Multiplayer-specific changes come from the official notes through v2.2.8.33019.
+**last_reconciled:** 2026-12-25
+**patch note:** current patch v2.2.8.33028 (2026-11-24) wins. Multiplayer-specific changes come from the official notes through v2.2.8.33019.
 
 ## Modes and lobby
 

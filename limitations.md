@@ -51,19 +51,10 @@ Checked by P1 on 2026-11-07 (one deep-research run; discovery is not exhaustive)
 
 ## Entries
 
-### Steam Community achievements page -- achievement list
-- Source: https://steamcommunity.com/stats/1605220/achievements
-- Block type: javascript-dependent (the visible page text loads only part of the list for an unsigned-in reader, but the page data carries all 102 names)
-- Why I think it has the answer: it is Steam's own canonical list (102 achievements, 60 rare)
-- What I could glean: all 102 display names and hidden flags (none hidden), with global completion percentages from Steam's keyless percentages endpoint
-- Best alternative I did get to: the full list in the stub list in `achievements.md`; trigger conditions are the part still not researched
-
 ### gamesplanet.com -- achievement list
 - Source: https://us.gamesplanet.com/community/dune-spice-wars-steam-key--5533-1/achievements
-- Block type: cloudflare
-- Why I think it has the answer: a search result described it as a Steam achievement listing (it states 103, one more than Steam)
-- What I could glean before the block: nothing beyond the search snippet
-- Best alternative I did get to: Steam Community page above; in P2 the trigger text for the 7 Conquest achievements was read on TrueSteamAchievements instead (still blocked 2026-11-07 for Gamesplanet)
+- Block type: cloudflare (tried again 2026-12-24)
+- Not needed any more: Steam's own list has 102 achievements, all in `achievements.md`; the 103 is this shop's count
 
 ### trophieshunter.com -- achievement list
 - Source: https://trophieshunter.com/games/dune-spice-wars-pc-xbox-series/achievements/full-house
@@ -85,17 +76,17 @@ Checked by P1 on 2026-11-07 (one deep-research run; discovery is not exhaustive)
 
 ### P1 (2026-11-07): gaps and open conflicts
 
-- Not covered after P1 and P2: default hotkey letters (images); graphics and audio option lists; Events and points-of-interest lists; the exact appearance conditions of 35 Resolutions; the Influence price of ending a Truce; the zone adjacency graph of the 26 Conquest regions; per-house ownership of the 42 passive bonuses; Corrino unit gear. (Closed by P2: the shared Development tree and its cost formula, the Atreides and Ecaz second-slot development, Armory gear for five factions, the 38 Resolutions and Standing, Conquest starting traits for every house, the seven blocked Conquest achievement triggers.)
+- Not covered after P1 and P2: default hotkey letters (images); graphics and audio option lists; Events and points-of-interest lists; the exact appearance conditions of 35 Resolutions; the Influence price of ending a Truce. The Conquest map is generated, so no region adjacency list exists. (Closed 2026-12-24: who owns each passive bonus, the Conquest region list, Corrino gear, the 102 achievements. Closed by P2: the shared Development tree and its cost formula, the Atreides and Ecaz second-slot development, Armory gear for five factions, the 38 Resolutions and Standing, Conquest starting traits for every house, the seven blocked Conquest achievement triggers.)
 - Open source conflicts (with every value and source): see `sections/conflicts.md`. That file holds each conflict at its own spoiler tier, so no disputed value is written here untagged. P2 resolved two P1 conflicts (Hawk and Spire stats) from dated official notes.
-- Unverified: the month Corrino (free update, 2022-09 per a news-list entry) and Ecaz (with 1.0) arrived; whether the Shiny New Gear and Interstellar Transit achievements trigger as described after the 2024-03 rework and for Fremen; the "True Friendship" achievement (in older lists, not among Steam's 102); what Steam patch v2.2.6.32935 changed (it has no post); whether Gamesplanet's 103 achievement titles (one more than Steam) are a real extra.
+- Unverified: the month Corrino (free update, 2022-09 per a news-list entry) and Ecaz (with 1.0) arrived; whether the Shiny New Gear and Interstellar Transit achievements trigger as described after the 2024-03 rework and for Fremen; the "True Friendship" achievement (in older lists, not among Steam's 102); what Steam patch v2.2.6.32935 changed (it has no post).
 - Discovery limit: P1 and P2 were each one deep-research run (one tool each). No fact was corroborated by a second research tool, and P2's own cross-check was by publication, not by tool.
 
 ### P2 (2026-11-07): sources found but not read, and tools
 
 - Gamesplanet and TrophiesHunter achievement pages -- HTTP 403 (blocked 2026-11-07). The trigger text P1 could not read was taken from TrueSteamAchievements instead. A person can open both in a browser.
 - SteamHunters, completionist.me, dunespicewars.com, gamestar.de -- not attempted in P2 (P1 recorded Cloudflare or 403 blocks).
-- Four developer changelists linked from Steam posts and exported through their public Google Docs links but not read in P2: Air and Sand (2022-11), Corrino (2022-09), the 1.0 release list (2023-09, holds the Ecaz bonuses) and the November 2023 list. They would fill the earliest Ecaz and Corrino rules and Corrino gear. The Corrino section of the Heroes of Dune changelist was also not read.
-- The NamuWiki Conquest page: the P2 capture stopped at 45,000 of 51,646 characters, so its "Arrakis Global List" section (regions and resources) and its footnotes are missing.
+- The developer changelists of 2022-09 (Corrino), 2022-11 (Air & Sand), 2023-09 (1.0) and November 2023 were read on 2026-12-24, and so was the Corrino section of the Heroes of Dune list.
+- The NamuWiki Conquest page was read to the end on 2026-12-24, regions and footnotes included.
 - Search-tool summaries only (not counted): TV Tropes, GameRiv and GamePretty, for the Governorship length (their figures are not counted as sources; the length conflict is in `sections/conflicts.md`).
 - r/Dunespicewars threads listed by title only (the Vernius guide was read in P3): a Vernius guide, a Harkonnen tricks thread, a House Moritani thread, Quinn's patch threads, and two threads on a late-game victory type not appearing or not working. Reddit reads in P2 used the RSS reader only, so comment sets may be partial.
 - No video was transcribed in P2 (no transcript tool).
@@ -104,12 +95,12 @@ Checked by P1 on 2026-11-07 (one deep-research run; discovery is not exhaustive)
 ### P3 (2026-11-07): House Vernius of Ix -- sources not read, tools, gaps
 
 - One deep-research run (no second tool, so nothing is corroborated across research tools). It read the full NamuWiki Conquest page (51,570 characters), which answers the P2 gap about the nine Vernius traits; its region list and the owner of each passive bonus are in `sections/conquest.md`.
-- Steam Community thread "Vernius Suck", https://steamcommunity.com/app/1605220/discussions/0/4363500868530352166 -- read only through a fetch-tool summary, not verbatim (April 2024: standing and design opinions). A person can open it in a browser.
-- Reddit threads, titles only: https://www.reddit.com/r/Dunespicewars/comments/1bdrgqg/is_house_vernius_underpowered/ (2024-03-13), https://www.reddit.com/r/Dunespicewars/comments/1jnpxjr/i_must_not_be_smart_enough_for_vernius/ (rate-limited, cited for two small claims and never read), /1m2jah5/ (Dune Circuit community mod), /1i9yim6/, /1lsxdbc/ (multiplayer tips) and the QuinnQuest threads. The Reddit reader returned coverage "unknown" on every thread read and the browser fetch was refused (challenge) on two. A signed-in browser can read the full comment trees.
+- Steam Community thread "Vernius Suck", https://steamcommunity.com/app/1605220/discussions/0/4363500868530352166 -- read in full 2026-12-24 (11 comments, April 2024).
+- Reddit threads, titles only: https://www.reddit.com/r/Dunespicewars/comments/1jnpxjr/i_must_not_be_smart_enough_for_vernius/ (rate-limited, cited for two small claims and never read), /1m2jah5/ (Dune Circuit community mod), /1i9yim6/, /1lsxdbc/ (multiplayer tips) and the QuinnQuest threads. The Reddit reader returned coverage "unknown" on every thread read and the browser fetch was refused (challenge) on two. A signed-in browser can read the full comment trees.
 - YouTube: four Vernius videos were transcribed (DuneBro 2024-03-12, Daevohk 2024-06-18, Jinshe in French 2024-03-30, Noteau in French 2024-05-11), the last three by keyword windows only. Found but not transcribed: DuneBro beginners guide (2024-03-08, captions saved), Grayzo (2025-08-22), a French overview and a councilors guide for all factions.
 - The DLC's store page and the contents and price of "The Ixian Edition" bundle are in `factions/vernius.md`. No Chinese or Russian Vernius strategy page was found; the localized store texts (French, German, Russian, Simplified Chinese) were used for the non-English check. German press (Gameswelt) was read through a fetch-tool summary.
 - Companion tools after P3: Duneopedia (Vernius councilors, 9 units, a 36-node tree with unique markers, Neural Node, undated; its "Faction Bonuses" block for Vernius is wrong and is not used); the older fan database dunespicewars.github.io is a 404; the Dune Circuit Community Mod and QuinnQuest threads change numbers and are not planners; three auto-generated guide sites (gleetron, fusa-ap5, ifrriqog on pages.dev) are unreliable and were not fetched. No planner, build-order tool, Vernius map or collectible tracker exists for this game.
-- Gaps (no readable source states them): development costs and tier positions; S-Vault building costs and upkeep; councilor unlock conditions; node count, per-region and distance limits, and whether an enemy captures a node; numeric tether ranges; what happens at 0 Fuel Cells without Water Batteries and whether units consume Fuel Cells per day; whether the first hero pick is free; Vernius's own Conquest win goals and any stage plan; whether a non-owner can join a lobby with a Vernius player; whether Vernius can earn the Scrappers achievement; the role of the Experimental Alloy Furnace; whether obfuscation can be broken or differs by mode; unlock conditions and Intel costs of Ambient Connection, Empirical Data and Hidden Backdoor; what v2.2.6.32935 changed for Vernius. Disputed values: `sections/conflicts.md`.
+- Gaps (no readable source states them): development costs and tier positions; S-Vault building costs and upkeep; councilor unlock conditions; node count, per-region and distance limits, and whether an enemy captures a node; numeric tether ranges; what happens at 0 Fuel Cells without Water Batteries and whether units consume Fuel Cells per day; Vernius's own Conquest win goals and any stage plan; whether a non-owner can join a lobby with a Vernius player; whether Vernius can earn the Scrappers achievement; the role of the Experimental Alloy Furnace; whether obfuscation can be broken or differs by mode; unlock conditions and Intel costs of Ambient Connection, Empirical Data and Hidden Backdoor; what v2.2.6.32935 changed for Vernius. Disputed values: `sections/conflicts.md`.
 
 ## Always-blocked categories
 

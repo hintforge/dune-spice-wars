@@ -6,7 +6,7 @@
 **entity-hidden:** no
 **first-encounter-zone:** n/a (generated maps)
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
+**last_reconciled:** 2026-12-24
 
 ## Current status
 
@@ -18,9 +18,9 @@ Surrounded neutral villages become Sanctuaries (cannot be attacked by other fact
 
 _source: https://dune-spice-wars.github.io/duneopedia/ecaz , https://dune-spice-wars.github.io/duneopedia/arrakis 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ecaz_ [Single source -- verify · class:community-wiki]
 
-Truce breaking: Duneopedia (undated) says Ecaz cannot betray a Truce; Ecaz could not at 1.0, and Community Update #4 (2024-11-18) says Ecaz can break a Truce with +100% Standing loss and no damage bonus. The "Reverend Mother" quest was removed for Ecaz in 2024-03 because it clashed with the no-break rule. No later change was found; the dated official note governs, but Duneopedia's contrary text is undated, so the disagreement is kept (`sections/conflicts.md`).
+Truce breaking: Ecaz can break a Truce since Community Update #4 (2024-11-18), with +100% Standing loss and no damage bonus. At the 1.0 release (2023-09) it could not, which is the rule Duneopedia still prints. The "Reverend Mother" quest was removed for Ecaz in 2024-03 because it clashed with the old rule.
 
-_source: https://dune-spice-wars.github.io/duneopedia/ecaz , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5679673637652411956 2026-11-07 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ecaz_ [Contradicted across sources -- see notes]
+_source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 , https://docs.google.com/document/d/1yjd1HlUXVF0plLlAPKSPA176uPMO0juZH3I_-ozy1lw , https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3t1nQmE0I 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: ecaz_ [Single source -- verify · class:official-pr]
 
 ## Units (HP / Power / Armor; patch: consistent with v2.2.3)
 

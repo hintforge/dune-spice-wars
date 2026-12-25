@@ -1,8 +1,8 @@
 # Dune: Spice Wars -- Conquest campaign
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
-**patch note:** current patch v2.2.8.33026 wins. Most rules here come from one Korean-language page (NamuWiki, machine-translated to English, page modified 2026-08-07; the P2 capture was cut off at 45,000 of 51,646 characters, so its region list is missing) plus official notes; the Steam beginner guide (2024-03) confirms the Pressure bar and the Fremen relationship bar. The Namu page was modified 2026-08-07 but still prints the pre-2024-11-18 territory goal of 8, so it does not reflect every patch change; where the two disagree the dated official note wins (the Great-House territory goal is 10). No Steam note since 2024-12-12 changes a Conquest rule except the Fremen main-base district of v2.2.8.33019. The Vernius Conquest has its full treatment in `factions/vernius.md`.
+**last_reconciled:** 2026-12-25
+**patch note:** current patch v2.2.8.33028 (2026-11-24) wins. Most rules here come from one Korean-language page (NamuWiki, machine-translated to English, page modified 2026-08-07) plus official notes; the Steam beginner guide (2024-03) confirms the Pressure bar and the Fremen relationship bar. The Namu page was modified 2026-08-07 but still prints the pre-2024-11-18 territory goal of 8, so it does not reflect every patch change; where the two disagree the dated official note wins (the Great-House territory goal is 10). No Steam note since 2024-12-12 changes a Conquest rule except the Fremen main-base district of v2.2.8.33019. The Vernius Conquest has its full treatment in `factions/vernius.md`.
 
 ## Flow
 
@@ -125,13 +125,23 @@ _source: https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA
 
 ## Passive bonuses
 
-One passive bonus is picked after each success. The page lists 42 in all: 16 are flagged in the page as public and 26 are not, but the page's ownership column is blank, so which house owns which is unrecorded [unlock-chain incomplete -- condition unknown]. Grouping the 26 by house theme (Harkonnen units and oppression, Ecaz masterpieces and sanctuaries, Vernius neural nodes and tethers, Smugglers underworld headquarters, Corrino imperial bases) is a reading, not a source fact.
+One passive bonus is picked after each success. The page lists 42: 16 that every faction can get and 26 that belong to one faction each, shown by that faction's emblem.
 
-The 16 flagged public: Attentive Ears (+10% Intel); Economy Developments (start with two tier-2 Economy Developments); Elimination Network (an assassin on operation); Friendly Ambassadors (+10% Standing gain); Formation Template (-20% basic unit cost and time); Head Start (tier 1 in every tree); Intelligence Support (+2% attack per agent); Sapper's Brigade (+10% damage per agent on that faction); Military Developments; Plundering Mindset (+10% Solari from looting); Propaganda Network (+10% Authority); Recruit Formation (units start promoted); Statecraft Developments; Spying Initiative (+50% agent speed and +2 max agents; it was +5 before 2024-11-18); Spying Vanguard (start with 1 agent); Wordy Diplomats (+10% Influence).
+The 16 for everyone: Attentive Ears (+10% Intel); Economy Developments (start with two tier-2 Economy Developments); Elimination Network (an assassin on operation); Friendly Ambassadors (+10% Standing gain); Formation Template (-20% basic unit cost and time); Head Start (tier 1 in every tree); Intelligence Support (+2% attack per agent); Sapper's Brigade (+10% damage per agent on that faction); Military Developments; Plundering Mindset (+10% Solari from looting); Propaganda Network (+10% Authority); Recruit Formation (units start promoted); Statecraft Developments; Spying Initiative (+50% agent speed and +2 max agents; it was +5 before 2024-11-18); Spying Vanguard (start with 1 agent); Wordy Diplomats (+10% Influence).
 
-The other 26 (names as machine-translated): Healthy Rations, Moral High Ground, Political Model, Wealth of Paragon, Minor Martyrdom, Sick Gambling, Secret Cabal, Talkative Survivors, Assault Formation, Expansion Taxes, Imperial Logistics, Structural Optimization, Defender of Arts, Luxury Garden, Resourcing Retreat, Tourney Culture, Culture of Curiosity, Maintenance Protocol, Research Grant, Serial Assembly, Dangerous Job, Distant Profits, Synergetic Advertising, Underworld Root, Early Reclaim, Holy Purpose.
+| Faction | Its own bonuses | tier |
+|---|---|---|
+| Atreides | Healthy Rations (+10% max health for military units); Moral High Ground (+50 base votes); Political Model (+10% all production per active Charter); Wealth of Paragon (above 200 Standing, +0.5 Solari per point) | progression |
+| Harkonnen | Minor Martyrdom (each Harkonnen unit death gives 2 Influence and 2 Authority); Sick Gambling (each gives 10 Solari); Secret Cabal (start with 2 brainwashed agents); Talkative Survivors (+10% Intel and Authority while a village is oppressed) | progression |
+| Corrino | Assault Formation (+1 Power for all military units); Expansion Taxes (+3 Authority per village rivals hold, after each council); Imperial Logistics (-10% Solari upkeep for military units); Structural Optimization (-50% Authority cost for villages around the imperial base) | progression |
+| Ecaz | Defender of Arts (+20% attack where a Masterpiece stands); Luxury Garden (Garden Resort gives +50% Influence and Knowledge); Resourcing Retreat (+3% attack per active Sanctuary); Tourney Culture (Champion +1 Power and +1 Armor) | progression |
+| Smugglers | Dangerous Job (+20% from pillaging enemy villages); Distant Profits (+1 Solari the further a village lies from the outpost); Synergetic Advertising (-10% Authority cost per adjacent Underworld Headquarters); Underworld Root (-15% cost to install one) | progression |
+| Fremen | Early Reclaim (start with +50 Authority); Holy Purpose (+0.5 Authority per Water held) | progression |
+| Vernius (DLC) | Culture of Curiosity (+2 Knowledge); Maintenance Protocol (-20% Solari upkeep for tethered units); Research Grant (50 Solari per finished Development); Serial Assembly (Neural Nodes -80% build time and Plascrete) | dlc:vernius |
 
-_source: https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
+The names are the page's own English; the effects are machine-translated.
+
+_source: https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki] [translated from: Korean]
 
 Development assets: +5 for each capital-siege secondary objective, +3 for the Agony secondary, +5 for plundering at Ancient Sietch; they are spent on allied land (the Smuggler goal needs 12 uses).
 
@@ -180,7 +190,7 @@ _source: https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA
 
 ## Run end and Conquest achievements
 
-House-win achievements: The Duke of Caladan (Atreides), The Baron of Giedi Prime (Harkonnen), The Emperor of Salusa Secundus (Corrino), The Archduchess of Ecaz (Ecaz), The Liberator of Dune and The Godfather of Arrakis (the two other house wins; the P2 text lists them in the house-win group without saying which of the Fremen and the Smugglers each belongs to). There are also eliminate-a-house achievements, Kwisatz Haderach (win a Conquest in under 4 in-game years; "in-game" is unconfirmed), Golden Path (win a Conquest on Insane) and Plans within Plans (a secondary-objective achievement whose trigger text was not given). Entries: `achievements.md`.
+House-win achievements: The Duke of Caladan (Atreides), The Baron of Giedi Prime (Harkonnen), The Emperor of Salusa Secundus (Corrino), The Archduchess of Ecaz (Ecaz), The Liberator of Dune (Fremen) and The Godfather of Arrakis (Smugglers). There are also eliminate-a-house achievements, Kwisatz Haderach (Steam's text: "Win a Conquest in less than 4 years"), Golden Path (win a Conquest on Insane) and Plans within Plans (win a Conquest mission with its secondary objective completed). Entries: `achievements.md`.
 
 _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
@@ -192,9 +202,22 @@ _source: https://truesteamachievements.com/game/Dune-Spice-Wars/achievements 202
 
 ## Conquest regions
 
-Conquest uses a fixed list of 26 named regions (positions shift slightly each run, resources are randomised): five capitals (Plains of Arrakeen, Carthag's Rift, Emperor's Landing, Heart of the Forest, and Scholar's Refuge which is the Vernius DLC capital) and 21 others: North Pole, Mount Idaho Range, Volcanic Range, Pasty Mesa, Broken Land, Hagga Basin, Imperial Basin, Plaster Basin, The Great Flat, Funeral Plain, Erg Habbanya, Erg Sihaya, Great Erg, Minor Erg, False Wall West, False Wall East, False Wall South, Harg Pass, Wind Pass, Grosse Valley, Cielago Depression. Some names are the page's English renderings and may differ in game. The adjacency of the regions was not published in any readable source, and the P2 capture lost the page's "Arrakis Global List" section (regions and resources): the node list is known, the edges are not. [location inventory incomplete]
+Conquest uses a fixed list of 26 named regions. Their positions shift a little each run, and up to three resources per region, which you unlock with development assets, are drawn at random. Five are capitals: Plains of Arrakeen (Atreides), Carthag's Rift (Harkonnen), Emperor's Landing (Corrino), Heart of the Forest (Ecaz) and Scholar's Refuge (Vernius). Capitals have no capture bonus and no Sietches; taking one removes that house.
 
-_source: https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
+Because the map is drawn anew each run, there is no fixed list of which region touches which: read the neighbours off your own map.
+
+| Region | Capture bonus | What is special | Sietch activity | tier |
+|---|---|---|---|---|
+| Mount Idaho Range | +25% Plascrete | sells Plascrete to CHOAM instead of Spice; no Spice and no sandworms | high | progression |
+| Volcanic Range | +20 Fuel Cells | sells Fuel Cells; no Spice and no sandworms | high | progression |
+| Pasty Mesa | +2 Authority | +2 Authority per allied Sietch; sells Authority; no Spice and no sandworms | very high | progression |
+| Broken Land | +25% Intel | +50% Intel production; sells Intel; no Spice and no sandworms | low | progression |
+| North Pole | +20 Water | Water Extractors can be built; sells Water; no Spice and no sandworms | none | progression |
+| Hagga Basin, Imperial Basin | +25% Manpower | none listed | low | progression |
+
+The other 14 give a capture bonus of +5 or +10 of one resource that the page shows only as a small picture without a name: +10 at The Great Flat, Funeral Plain (Sietch activity low), Erg Habbanya and Erg Sihaya (high); +5 at Plaster Basin, Grose Valley and Cielago Depression (low), Harg Pass and Wind Pass (medium), Great Erg, Minor Erg and False Wall West, East and South (high).
+
+_source: https://en.namu.wiki/w/Dune:%20Spice%20Wars/%EC%A0%95%EB%B3%B5%20%EB%AA%A8%EB%93%9C 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki] [translated from: Korean]
 
 ## Reception
 

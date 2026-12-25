@@ -1,8 +1,8 @@
 # Dune: Spice Wars -- Solo skirmish (Battle of Arrakis, Kanly Duel, tutorials)
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-07
-**patch note:** current patch v2.2.8.33026 wins. Several lines below come from 2022-2023 guides and are labelled as such.
+**last_reconciled:** 2026-12-25
+**patch note:** current patch v2.2.8.33028 (2026-11-24) wins. Several lines below come from 2022-2023 guides and are labelled as such.
 
 ## Modes in this file
 

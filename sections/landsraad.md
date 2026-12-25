@@ -1,8 +1,8 @@
 # Dune: Spice Wars -- Landsraad: Standing, votes, Resolutions, Governorship
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-24
-**patch note:** current patch v2.2.8.33026 (2026-11-06) wins. No Steam patch note after v2.2.5 (2024-12-12) touches Landsraad rules (the 2025-07-09 note changes the Vernius Harmless Gadget treaty only); v2.2.6.32935 existed by 2025-04-21 but has no Steam post, so its contents are unknown. Older facts are kept with the patch they were true on and are labelled where the current status is unverified. The basic council, Charter and CHOAM rules are in `mechanics.md`; this file holds the P2 detail.
+**last_reconciled:** 2026-12-25
+**patch note:** current patch v2.2.8.33028 (2026-11-24) wins. No Steam patch note after v2.2.5 (2024-12-12) touches Landsraad rules (the 2025-07-09 note changes the Vernius Harmless Gadget treaty only); v2.2.6.32935 existed by 2025-04-21 but has no Steam post, so its contents are unknown. Older facts are kept with the patch they were true on and are labelled where the current status is unverified. The basic council, Charter and CHOAM rules are in `mechanics.md`; this file holds the P2 detail.
 
 ## Landsraad Standing: gains and losses
 
@@ -144,7 +144,7 @@ _source: https://www.reddit.com/r/Dunespicewars/comments/1orxpub/dune_governorsh
 
 ### How many days the Governor must hold the title (unresolved)
 
-The sources disagree and no source states the value on v2.2.8.33026. Every value found is recorded here; none is a decision. Searches in Russian, Simplified Chinese and German returned only English pages (checked, nothing non-English found).
+The sources disagree and no source states the value on v2.2.8.33028. Every value found is recorded here; none is a decision. Searches in Russian, Simplified Chinese and German returned only English pages (checked, nothing non-English found).
 
 | Source | Value | Date | Note | tier |
 |---|---|---|---|---|

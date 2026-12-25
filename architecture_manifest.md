@@ -1,7 +1,7 @@
 # Dune: Spice Wars -- Architecture manifest
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-11-07
+**last_reconciled:** 2026-12-25
 **research_run:** P1, P2 and P3 (each a single deep-research run, ingested 2026-11-07)
 
 This game has no `nav/` folder (generated maps, no zone graph), so the manifest lives here at the corpus root. The reader's session-start discovery reads this file.
@@ -30,4 +30,4 @@ vector-extensions: factions
 - **Localization-mechanism class:** none (confirmed by P1; single community-wiki source for the "no fixed site" half).
 - **Zone graph:** not applicable for generated maps. The 26 named Conquest regions are listed in `sections/conquest.md`; their adjacency is unpublished [location inventory incomplete].
 - **Source-language set:** the developer language French plus Russian, Simplified Chinese and German; Steam lists nine supported languages (English, French, German, Spanish - Spain, Polish, Portuguese - Brazil, Russian, Simplified Chinese, Italian).
-- **Patch the corpus targets:** the current patch wins. Stage 0 found v2.2.8.33026 (2026-11-06) as the latest update; the manifest's `game-version` above is the Steam build the player reported.
+- **Patch the corpus targets:** the current patch wins. Stage 0 found v2.2.8.33026 (2026-11-06) as the latest update; v2.2.8.33028 (2026-11-24) followed and changes no rule; the manifest's `game-version` above is the Steam build the player reported.

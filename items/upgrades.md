@@ -1,8 +1,8 @@
 # Dune: Spice Wars -- Upgrades
 
 **status:** research-integrated
-**last_reconciled:** 2026-11-07
-**patch note:** Duneopedia (undated; consistent with v2.2.3) supplies the node and building lists; official notes supply the balance changes. Current patch v2.2.8.33026 wins; P2 re-checked: no Steam post after v2.2.5 changes a Development; P3 found the 2025-07-09 post (v2.2.7.32974) changes the Vernius Harmless Gadget treaty, which is not a Development. The shared Development tree and its cost formula are now in `items/developments.md` and the Armory gear lists are in `items/gear.md`; this file holds the unique nodes per faction and the 2024-12-04 gear reworks. House Vernius is the last section below.
+**last_reconciled:** 2026-12-25
+**patch note:** Duneopedia (undated; consistent with v2.2.3) supplies the node and building lists; official notes supply the balance changes. Current patch v2.2.8.33028 (2026-11-24) wins; P2 re-checked: no Steam post after v2.2.5 changes a Development; P3 found the 2025-07-09 post (v2.2.7.32974) changes the Vernius Harmless Gadget treaty, which is not a Development. The shared Development tree and its cost formula are now in `items/developments.md` and the Armory gear lists are in `items/gear.md`; this file holds the unique nodes per faction and the 2024-12-04 gear reworks. House Vernius is the last section below.
 
 Unique Developments per faction counted from the faction pages: Atreides 12, Harkonnen 11, Smugglers 12, Fremen 14, Corrino 12, Ecaz 12, Vernius 12. The lists below are grouped by Development category in the source's order (Statecraft, Expansion, Economy, Military where the source gave the groups; Harkonnen, Corrino and Fremen lists follow the source's groups).
 
@@ -34,9 +34,9 @@ Unique buildings: Trafficking Station (Village), Underground Tunnels (Main Base)
 
 _source: https://dune-spice-wars.github.io/duneopedia/smugglers , https://dune-spice-wars.github.io/duneopedia/buildings , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506359205976 2026-11-07 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: smugglers_ [Single source -- verify · class:community-wiki]
 
-Main Base Hidden Explosives: Duneopedia says it destroys 20 Armor from the Main Base; Community Update #4 says it no longer reduces armor but disables the Main Base's attack for a day. The official note is the later source, but a later change is not ruled out.
+Main Base Hidden Explosives: since Community Update #4 (2024-11-18) they no longer take armor from the Main Base; they switch off its attack for a day. Duneopedia's "destroys 20 Armor" is an older value.
 
-_source: https://dune-spice-wars.github.io/duneopedia/smugglers , https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 2026-11-07 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: smugglers_ [Contradicted across sources -- see notes]
+_source: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1783238125343186 , https://docs.google.com/document/d/1kgajYkMYh6QC1wzq8RQfmYiiNiTF7-svVo3t1nQmE0I 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: smugglers_ [Single source -- verify · class:official-pr]
 
 > see factions/smugglers.md for full summary
 
